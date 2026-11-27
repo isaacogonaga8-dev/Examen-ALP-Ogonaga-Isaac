@@ -148,33 +148,6 @@ Examen-ALP-Apellido-Nombre/
 
 ---
 
-## ⚙️ 7. Compilación y ejecución
-
-**Requisitos:** JDK 17 o superior (`java -version` para comprobarlo).
-
-Ejecuta los comandos **desde la raíz del repositorio**, para que la carpeta `datos/` se encuentre correctamente.
-
-```bash
-# 1. Clonar el repositorio
-git clone https://github.com/<usuario>/Examen-ALP-Apellido-Nombre.git
-cd Examen-ALP-Apellido-Nombre
-
-# 2. Compilar
-javac -d out src/*.java
-
-# 3. Ejecutar
-java -cp out Main
-```
-
-En Windows (PowerShell), si `src/*.java` no se expande, usa:
-
-```powershell
-javac -d out (Get-ChildItem src\*.java)
-java -cp out Main
-```
-
----
-
 ## 💾 8. Formato del archivo de datos
 
 Archivo: `datos/estudiantes.txt` · un registro por línea · campos separados por `;`
@@ -197,8 +170,6 @@ El promedio y el estado **no se guardan**: se recalculan al cargar las notas.
 
 ## 🧪 9. Casos de prueba
 
-Detalle completo en [`docs/CasosDePrueba.md`](docs/CasosDePrueba.md).
-
 | Caso | Situación | Estado |
 |---|---|---|
 | CP01 | Registro correcto de un estudiante | ⬜ |
@@ -214,11 +185,6 @@ Detalle completo en [`docs/CasosDePrueba.md`](docs/CasosDePrueba.md).
 
 ---
 
-## 📸 10. Evidencia de ejecución
-
-![Ejecución de AulaLogic](evidencias/Ejecucion.png)
-
----
 
 ## 🔀 11. Control de versiones
 
@@ -250,6 +216,6 @@ _Escribe aquí las limitaciones reales de tu solución. Si no hay, indícalo._
 
 **Universidad Técnica de Ambato · Ingeniería de Software · Algoritmos y Lógica de Programación**
 
-Hecho por _Apellido Nombre_
+Hecho por Ogonaga Isaac 
 
 </div>
