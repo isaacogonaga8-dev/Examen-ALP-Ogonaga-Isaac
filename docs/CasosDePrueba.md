@@ -116,7 +116,3 @@
 | **Resultado obtenido** | _…_ |
 | **Estado** | ⬜ |
 
-
-## 🧾 Conclusión
-
-_Escribe aquí cuántas pruebas aprobaron, cuáles fallaron y qué corregiste._
