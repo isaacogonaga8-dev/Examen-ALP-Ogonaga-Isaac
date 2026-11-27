@@ -41,7 +41,6 @@ AulaLogic funciona por **consola**, **conserva los registros** después de cerra
 | Opción del menú | Control del flujo con ciclo y selección | Mensajes informativos o de error |
 | Código a buscar | Búsqueda en la lista | Datos del estudiante o aviso de que no existe |
 
-> El análisis completo está en [`docs/Analisis.md`](docs/Analisis.md).
 
 ---
 
