@@ -20,13 +20,10 @@ Facultad de Ingeniería en Sistemas, Electrónica e Industrial · Carrera de Ing
 
 | Campo | Detalle |
 |---|---|
-| **Estudiante** | _Apellido Nombre_ |
+| **Estudiante** | Ogonaga Isaac |
 | **Asignatura** | Algoritmos y Lógica de Programación |
-| **Nivel / Modalidad** | Primero / Individual |
-| **Examen** | Práctico Integrador (120 min · 2,00 puntos) |
-| **Variante asignada** | _A–H_ |
-| **Promedio mínimo de aprobación** | _11–18 (según variante)_ |
-| **Fecha** | _dd/mm/aaaa_ |
+| **Nivel / Modalidad** | Primero / B |
+| **Fecha** | 27/11/2026 |
 
 ---
 
